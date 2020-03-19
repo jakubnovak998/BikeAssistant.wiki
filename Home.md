@@ -4,8 +4,12 @@
  - Krzysztof Kopycki
 
 **2)Temat projektu:** BikingAssistant
+
 **3)Rodzaj aplikacji:** webowo-mobilna
-**4)Języki programowania:** PYTHON, IONIC
+
+**4)Języki programowania i technologie:** 
+- PYTHON
+- IONIC FRAMEWORK
 **5)Krótki opis funkcjonalności:** 
 - plany treningowe (użytkownik ustala ile chciałby przejechać w danym tygodniu)
 - wyliczanie średniej prędkości dla danej trasy i czasu trwania przejazdu
