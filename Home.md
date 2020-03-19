@@ -1,7 +1,8 @@
 **1.Skład grupy: **
-* - Patryk Łuczak 
-* - Jakub Nowak
-* - Krzysztof Kopycki
+ - Patryk Łuczak 
+ - Jakub Nowak
+ - Krzysztof Kopycki
+
 **2)Temat projektu:** BikingAssistant
 **3)Rodzaj aplikacji:** webowo-mobilna
 **4)Języki programowania:** PYTHON, IONIC
