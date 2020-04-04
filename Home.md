@@ -4,10 +4,10 @@
  - Krzysztof Kopycki
 
 **2)Temat projektu:**
- BikingAssistant
+ BikeAssistant
 
 **3)Rodzaj aplikacji:** 
-webowo-mobilna
+mobilna
 
 **4)Języki programowania i technologie:** 
 - PYTHON
