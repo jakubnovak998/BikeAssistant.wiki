@@ -10,8 +10,8 @@
 mobilna
 
 **4)Języki programowania i technologie:** 
-- PYTHON
-- IONIC FRAMEWORK
+- PYTHON (Flask)
+- Typescript(IONIC FRAMEWORK)
 
 **5)Krótki opis funkcjonalności:** 
 - plany treningowe (użytkownik ustala ile chciałby przejechać w danym tygodniu)
